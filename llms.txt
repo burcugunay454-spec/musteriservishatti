@@ -1,0 +1,35 @@
+# Müşteri Servis Hattı
+
+> Beyaz eşyanız arızalandığında telefonda ne söylemeniz gerektiğini, belirtinin ne anlattığını ve randevunun nasıl planlandığını öğrenin. Bağımsız özel servis.
+
+Müşteri Servis Hattı, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+
+## Sayfalar
+
+- [Ana sayfa](https://musteriservishatti.com.tr/): Beyaz Eşya Arıza ve Randevu Hattı | Müşteri Servis Hattı
+- [Hakkımızda](https://musteriservishatti.com.tr/hakkimizda.html)
+- [Gizlilik ve KVKK Aydınlatma Metni](https://musteriservishatti.com.tr/gizlilik.html)
+- [Çerez Politikası](https://musteriservishatti.com.tr/cerez-politikasi.html)
+- [Hizmet Koşulları](https://musteriservishatti.com.tr/hizmet-kosullari.html)
+
+## Ana sayfadaki konular
+
+- Örnek bir görüşme
+- Belirti panosu
+- Hatta en çok konuşulan cihazlar
+- Aramadan önceki on dakika
+- Randevu nasıl yerleşir?
+- Görüşmede ve serviste haklarınız
+- Garanti sürüyorsa önce üretici
+- Hatta sorulanlar
+- Hat bilgileri
+
+## Sık sorulanlar
+
+- Müşteri Servis Hattı hangi markaya ait?
+- Telefonda arıza çözülür mü?
+- Hata kodunu okuyamıyorum, ne yapmalıyım?
+- Numaram reklam için kullanılır mı?
+- Randevuyu iptal edebilir miyim?
+
+Tam metin: https://musteriservishatti.com.tr/llms-full.txt

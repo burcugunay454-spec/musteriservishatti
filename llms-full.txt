@@ -1,0 +1,129 @@
+# Müşteri Servis Hattı
+
+> Beyaz eşyanız arızalandığında telefonda ne söylemeniz gerektiğini, belirtinin ne anlattığını ve randevunun nasıl planlandığını öğrenin. Bağımsız özel servis.
+
+Müşteri Servis Hattı, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+
+# Makine sustuysa, siz anlatın
+
+Beyaz eşya arızasında en çok zaman, belirtiyi tarif ederken kaybolur. Telefonda neyi nasıl söyleyeceğinizi gösteriyoruz; gerisini randevuda birlikte çözüyoruz.
+İletişim bilgileri
+Bağımsız özel servis hattıdır; bir üreticinin müşteri hizmetleri veya yetkili servis hattı değildir.
+
+## Örnek bir görüşme
+
+Aşağıdaki konuşma kurgudur. Amacı, kısa ve net cevapların işi nasıl kolaylaştırdığını göstermektir.
+
+Hat Hangi cihaz ve ne yapıyor?
+Siz Çamaşır makinesi. Yıkıyor ama sıkmaya geçmeden duruyor.
+Hat Durduğunda içinde su var mı?
+Siz Evet, kapağın yarısına kadar.
+Hat Alt kapaktaki filtreye bakıldı mı?
+Siz Hayır, açmadık.
+Hat O halde tahliye tarafı kontrol edilecek. İlçenizi ve uygun günü alalım.
+
+## Belirti panosu
+
+Her belirti aynı hızda davranmayı gerektirmez. Sağ sütun ne kadar beklenebileceğine dair genel bir fikir verir.
+Belirti Ne anlatıyor olabilir? Ne yapmalı?
+
+Yanık kokusu Kablo, rezistans veya motor ısınması Hemen fişi çekin, çalıştırmayın
+
+Zeminde su Hortum, keçe veya pompa kaçağı Musluğu kapatın, elektriği kesin
+
+Buzdolabı ılık Fan, sensör veya kompresör Kapıyı açmayın, aynı gün bildirin
+
+Su boşalmıyor Tıkalı filtre, pompa, hortum Filtreye bakın, sürerse bildirin
+
+Sıkmada sarsıntı Dengesiz yük, ayak, amortisör Yükü dağıtın, zemini kontrol edin
+
+Mat bardak Kireç, tuz ayarı, düşük ısı Tuzu tamamlayın, sıcak program deneyin
+
+## Hatta en çok konuşulan cihazlar
+
+Ev tipi ve garanti dışı cihazlar için randevu alınır.
+
+### Buzdolabı
+
+“Çalışıyor ama soğutmuyor” cümlesi yetmez. Hangi bölme, ne zamandan beri, ses var mı? Bu üç yanıt olası nedenleri epey daraltır.
+
+### Çamaşır makinesi
+
+Ekrandaki harf ve rakamı olduğu gibi okuyun. Kod yoksa programın hangi dakikada durduğunu söyleyin.
+
+### Bulaşık makinesi
+
+Suyu alıyor mu, ısıtıyor mu, boşaltıyor mu? Üçüne ayrı ayrı kulak verin.
+
+### Kurutma makinesi
+
+Kurutma süresi uzadıysa önce filtreyi ve su haznesini kontrol edip sonucu bildirin.
+
+### Fırın ve ocak
+
+Gaz kokusu alırsanız servis hattını değil, önce vanayı kapatıp 187 doğal gaz acil hattını arayın. Elektrikli fırın arızaları için randevu alabilirsiniz.
+
+## Aramadan önceki on dakika
+
+Güvenli ve herkesin yapabileceği dört kontrol.
+Priz Aynı prize başka bir alet takıp çalıştığını görün.
+Sigorta Panoda inmiş sigorta varsa yalnız bir kez kaldırın.
+Musluk Arkadaki su musluğu tam açık mı bakın.
+Kilit Çocuk kilidi ya da gecikmeli başlatma açık kalmış olabilir.
+
+## Randevu nasıl yerleşir?
+
+Kesin dakika sözü vermiyoruz; trafik ve önceki iş süreyi etkiler. Bunun yerine aralık veririz.
+
+### Arama anında
+
+İlçeniz sorulur. Hizmet verilmeyen bir bölgedeyseniz bu hemen söylenir.
+
+### Randevu öncesi
+
+Gün ve saat aralığı netleşir. Kontrol ücreti varsa bu aşamada öğrenirsiniz.
+
+### Randevu günü
+
+Teknisyen gelmeden haber verilir. Gecikme olursa yeni aralık bildirilir.
+
+## Görüşmede ve serviste haklarınız
+
+Bunları sormaktan çekinmeyin.
+Gelen kişinin adını ve hangi işletmeden geldiğini öğrenmek
+Arızanın nedenini gözünüzle görmek
+Toplam tutarı işten önce öğrenmek
+Teklifi reddetmek ya da düşünmek için zaman istemek
+Değişen parçayı incelemek
+Yapılan iş ve ödeme için belge almak
+
+## Garanti sürüyorsa önce üretici
+
+Garantisi devam eden cihazlarda ücretsiz onarım hakkınız olabilir. Bu durumda doğru adres, garanti belgenizdeki yetkili servistir. Biz yetkili servis değiliz ve garanti kapsamında işlem yapamayız.
+Garanti bitmişse ya da belgenizi bulamıyorsanız, fatura tarihine bakmak çoğu zaman durumu netleştirir.
+
+## Hatta sorulanlar
+
+Müşteri Servis Hattı hangi markaya ait?
+Hiçbirine. Bağımsız bir özel servistir. Bir üreticinin müşteri hizmetlerine ulaşmak istiyorsanız garanti belgenizdeki numarayı kullanın.
+
+Telefonda arıza çözülür mü?
+Filtre, musluk, kilit gibi basit nedenler çözülebilir. Cihazı açmayı gerektiren işlemler telefonda tarif edilmez.
+
+Hata kodunu okuyamıyorum, ne yapmalıyım?
+Ekranın fotoğrafını çekin ya da yanıp sönen ışıkların sayısını not edin. Bu da kod kadar işe yarar.
+
+Numaram reklam için kullanılır mı?
+Hayır. Numaranız yalnız talebiniz ve randevunuz için kullanılır.
+
+Randevuyu iptal edebilir miyim?
+Teknisyen yola çıkmadan haber vererek iptal edebilir veya erteleyebilirsiniz.
+
+## Hat bilgileri
+
+Cihazı, belirtiyi ve ilçenizi söylemeniz yeterli. Şifre, kart bilgisi veya onay kodu istenmez.
+Telefon
+Numara eklenecek
+
+WhatsApp
+Numara eklenecek
