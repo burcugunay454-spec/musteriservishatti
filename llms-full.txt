@@ -1,49 +1,29 @@
 # Müşteri Servis Hattı
 
-> Beyaz eşyanız arızalandığında telefonda ne söylemeniz gerektiğini, belirtinin ne anlattığını ve randevunun nasıl planlandığını öğrenin. Bağımsız özel servis.
+> Antalya'da buzdolabı, çamaşır, bulaşık makinesi, kombi ve klima için randevulu yerinde onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
 
 Müşteri Servis Hattı, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
 Telefon: 0242 325 58 06
 
-# Makine sustuysa, siz anlatın
+Randevulu yerinde onarım
 
-Beyaz eşya arızasında en çok zaman, belirtiyi tarif ederken kaybolur. Telefonda neyi nasıl söyleyeceğinizi gösteriyoruz; gerisini randevuda birlikte çözüyoruz.
-Ara: 0242 325 58 06
+# Antalya beyaz eşya, kombi ve klima servisi
+
+Buzdolabı, çamaşır, bulaşık ve kurutma makinesi, kombi ve klima arızalarında belirtiyi telefonda dinliyor, randevuyu planlıyor, onarımı yerinde yapıyoruz.
+Ara: 0242 325 58 06 Hizmetleri inceleyin
 Bağımsız özel servis hattıdır; bir üreticinin müşteri hizmetleri veya yetkili servis hattı değildir.
 
-## Örnek bir görüşme
+Yerinde tespit Arıza, cihaz bulunduğu yerde kontrol edilir.
+Önceden fiyat Toplam tutar işe başlamadan söylenir.
+Onaylı işlem Onayınız olmadan parça değiştirilmez.
+Yazılı belge Yapılan iş ve ödeme belgelenir.
 
-Aşağıdaki konuşma kurgudur. Amacı, kısa ve net cevapların işi nasıl kolaylaştırdığını göstermektir.
+Hizmetler
 
-Hat Hangi cihaz ve ne yapıyor?
-Siz Çamaşır makinesi. Yıkıyor ama sıkmaya geçmeden duruyor.
-Hat Durduğunda içinde su var mı?
-Siz Evet, kapağın yarısına kadar.
-Hat Alt kapaktaki filtreye bakıldı mı?
-Siz Hayır, açmadık.
-Hat O halde tahliye tarafı kontrol edilecek. İlçenizi ve uygun günü alalım.
+## Servis verdiğimiz cihazlar
 
-## Belirti panosu
-
-Her belirti aynı hızda davranmayı gerektirmez. Sağ sütun ne kadar beklenebileceğine dair genel bir fikir verir.
-Belirti Ne anlatıyor olabilir? Ne yapmalı?
-
-Yanık kokusu Kablo, rezistans veya motor ısınması Hemen fişi çekin, çalıştırmayın
-
-Zeminde su Hortum, keçe veya pompa kaçağı Musluğu kapatın, elektriği kesin
-
-Buzdolabı ılık Fan, sensör veya kompresör Kapıyı açmayın, aynı gün bildirin
-
-Su boşalmıyor Tıkalı filtre, pompa, hortum Filtreye bakın, sürerse bildirin
-
-Sıkmada sarsıntı Dengesiz yük, ayak, amortisör Yükü dağıtın, zemini kontrol edin
-
-Mat bardak Kireç, tuz ayarı, düşük ısı Tuzu tamamlayın, sıcak program deneyin
-
-## Hatta en çok konuşulan cihazlar
-
-Ev tipi ve garanti dışı cihazlar için randevu alınır.
+Ev tipi ve garanti dışı cihazlar için randevu alınır. Her kartta, ararken söylemeniz işe yarayacak bilgiler var.
 
 ### Buzdolabı
 
@@ -61,37 +41,88 @@ Suyu alıyor mu, ısıtıyor mu, boşaltıyor mu? Üçüne ayrı ayrı kulak ver
 
 Kurutma süresi uzadıysa önce filtreyi ve su haznesini kontrol edip sonucu bildirin.
 
-### Fırın ve ocak
+### Kombi
 
-Gaz kokusu alırsanız servis hattını değil, önce vanayı kapatıp 187 doğal gaz acil hattını arayın. Elektrikli fırın arızaları için randevu alabilirsiniz.
+Basınç göstergesindeki değeri ve ekrandaki kodu not alın; sıcak su mu, kalorifer mi, ikisi birden mi çalışmıyor, onu söyleyin.
+
+### Klima
+
+Soğutmuyor, su damlatıyor ya da koku yapıyorsa hangi modda çalıştığını ve dış ünitenin dönüp dönmediğini belirtin. Filtre temizliği ve bakım için de randevu alınır.
+
+Fırın, ocak ve gaz kokusu Gaz kokusu alırsanız servis hattını değil, önce vanayı kapatıp 187 doğal gaz acil hattını arayın; elektrik düğmelerine dokunmayın. Elektrikli fırın arızaları için randevu alabilirsiniz.
+
+Belirtiler
+
+## Belirti tablosu
+
+Her belirti aynı hızda davranmayı gerektirmez. Son sütun ne kadar beklenebileceğine dair genel bir fikir verir.
+Belirti Ne anlatıyor olabilir? Ne yapmalı?
+
+Yanık kokusu Kablo, rezistans veya motor ısınması Hemen fişi çekin, çalıştırmayın
+
+Zeminde su Hortum, keçe veya pompa kaçağı Musluğu kapatın, elektriği kesin
+
+Kombi basıncı düşük Tesisatta kaçak veya eksik su Kodu not alın, aynı gün bildirin
+
+Buzdolabı ılık Fan, sensör veya kompresör Kapıyı açmayın, aynı gün bildirin
+
+Klimadan su damlıyor Tıkalı drenaj hortumu, kirli filtre Kapatın, altını koruyun, randevu alın
+
+Su boşalmıyor Tıkalı filtre, pompa, hortum Filtreye bakın, sürerse bildirin
+
+Arama
+
+## Telefonda nasıl ilerliyoruz?
+
+Aşağıdaki görüşme kurgudur. Amacı, kısa ve net cevapların işi nasıl kolaylaştırdığını göstermektir.
+
+Hat Hangi cihaz ve ne yapıyor?
+Siz Çamaşır makinesi. Yıkıyor ama sıkmaya geçmeden duruyor.
+Hat Durduğunda içinde su var mı?
+Siz Evet, kapağın yarısına kadar.
+Hat Alt kapaktaki filtreye bakıldı mı?
+Siz Hayır, açmadık.
+Hat O halde tahliye tarafı kontrol edilecek. İlçenizi ve uygun günü alalım.
+
+Ön kontrol
 
 ## Aramadan önceki on dakika
 
 Güvenli ve herkesin yapabileceği dört kontrol.
 Priz Aynı prize başka bir alet takıp çalıştığını görün.
 Sigorta Panoda inmiş sigorta varsa yalnız bir kez kaldırın.
-Musluk Arkadaki su musluğu tam açık mı bakın.
-Kilit Çocuk kilidi ya da gecikmeli başlatma açık kalmış olabilir.
+Musluk ve vana Su musluğu ya da kombi vanası tam açık mı bakın.
+Kilit ve kumanda Çocuk kilidi, gecikmeli başlatma veya kumanda pili sorunu olabilir.
+
+Süreç
 
 ## Randevu nasıl yerleşir?
 
 Kesin dakika sözü vermiyoruz; trafik ve önceki iş süreyi etkiler. Bunun yerine aralık veririz.
+1
 
 ### Arama anında
 
 İlçeniz sorulur. Hizmet verilmeyen bir bölgedeyseniz bu hemen söylenir.
 
+2
+
 ### Randevu öncesi
 
 Gün ve saat aralığı netleşir. Kontrol ücreti varsa bu aşamada öğrenirsiniz.
+
+3
 
 ### Randevu günü
 
 Teknisyen gelmeden haber verilir. Gecikme olursa yeni aralık bildirilir.
 
+Haklarınız
+
 ## Görüşmede ve serviste haklarınız
 
 Bunları sormaktan çekinmeyin.
+
 Gelen kişinin adını ve hangi işletmeden geldiğini öğrenmek
 Arızanın nedenini gözünüzle görmek
 Toplam tutarı işten önce öğrenmek
@@ -103,6 +134,8 @@ Yapılan iş ve ödeme için belge almak
 
 Garantisi devam eden cihazlarda ücretsiz onarım hakkınız olabilir. Bu durumda doğru adres, garanti belgenizdeki yetkili servistir. Biz yetkili servis değiliz ve garanti kapsamında işlem yapamayız.
 Garanti bitmişse ya da belgenizi bulamıyorsanız, fatura tarihine bakmak çoğu zaman durumu netleştirir.
+
+Sorular
 
 ## Hatta sorulanlar
 
@@ -121,8 +154,13 @@ Hayır. Numaranız yalnız talebiniz ve randevunuz için kullanılır.
 Randevuyu iptal edebilir miyim?
 Teknisyen yola çıkmadan haber vererek iptal edebilir veya erteleyebilirsiniz.
 
+İletişim
+
 ## Hat bilgileri
 
 Cihazı, belirtiyi ve ilçenizi söylemeniz yeterli. Şifre, kart bilgisi veya onay kodu istenmez.
 Telefon
 0242 325 58 06
+
+Hizmet bölgesi
+Antalya

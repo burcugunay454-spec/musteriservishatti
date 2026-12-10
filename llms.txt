@@ -1,6 +1,6 @@
 # Müşteri Servis Hattı
 
-> Beyaz eşyanız arızalandığında telefonda ne söylemeniz gerektiğini, belirtinin ne anlattığını ve randevunun nasıl planlandığını öğrenin. Bağımsız özel servis.
+> Antalya'da buzdolabı, çamaşır, bulaşık makinesi, kombi ve klima için randevulu yerinde onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
 
 Müşteri Servis Hattı, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
@@ -8,7 +8,7 @@ Telefon: 0242 325 58 06
 
 ## Sayfalar
 
-- [Ana sayfa](https://musteriservishatti.com.tr/): Beyaz Eşya Arıza ve Randevu Hattı | Müşteri Servis Hattı
+- [Ana sayfa](https://musteriservishatti.com.tr/): Antalya Beyaz Eşya, Kombi ve Klima Servisi | Müşteri Servis Hattı
 - [Hakkımızda](https://musteriservishatti.com.tr/hakkimizda.html)
 - [Gizlilik ve KVKK Aydınlatma Metni](https://musteriservishatti.com.tr/gizlilik.html)
 - [Çerez Politikası](https://musteriservishatti.com.tr/cerez-politikasi.html)
@@ -16,9 +16,9 @@ Telefon: 0242 325 58 06
 
 ## Ana sayfadaki konular
 
-- Örnek bir görüşme
-- Belirti panosu
-- Hatta en çok konuşulan cihazlar
+- Servis verdiğimiz cihazlar
+- Belirti tablosu
+- Telefonda nasıl ilerliyoruz?
 - Aramadan önceki on dakika
 - Randevu nasıl yerleşir?
 - Görüşmede ve serviste haklarınız
